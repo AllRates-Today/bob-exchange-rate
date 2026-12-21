@@ -32,17 +32,17 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-18 by Bank of Botswana — 7 rates. Updated 2026-12-18.</summary>
+<summary>Table as text: published 2026-12-21 by Bank of Botswana — 7 rates. Updated 2026-12-21.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| BWP | CNH | reference | 0.477 |
-| BWP | EUR | reference | 0.0662 |
+| BWP | CNH | reference | 0.4759 |
+| BWP | EUR | reference | 0.0664 |
 | BWP | GBP | reference | 0.0555 |
-| BWP | JPY | reference | 11.45 |
-| BWP | USD | reference | 0.0711 |
-| BWP | XDR | reference | 0.0535 |
-| BWP | ZAR | reference | 1.2579 |
+| BWP | JPY | reference | 11.48 |
+| BWP | USD | reference | 0.0709 |
+| BWP | XDR | reference | 0.0534 |
+| BWP | ZAR | reference | 1.2587 |
 
 </details>
 
